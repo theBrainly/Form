@@ -1,0 +1,30 @@
+[
+  {
+    "name": "sandeep kumar",
+    "email": "a9540183487@gmail.com",
+    "phone": "07048719199",
+    "education": "10th",
+    "experience": "beginner",
+    "courses": [
+      "data-entry"
+    ],
+    "goals": "df",
+    "jobInterest": "yes",
+    "comments": "",
+    "timestamp": "2026-01-20T08:04:42.432Z"
+  },
+  {
+    "name": "sandeep kumar",
+    "email": "a9540183487@gmail.com",
+    "phone": "07048719199",
+    "education": "12th",
+    "experience": "no",
+    "courses": [
+      "tally"
+    ],
+    "goals": "dfg",
+    "jobInterest": "yes",
+    "comments": "",
+    "timestamp": "2026-01-20T08:06:57.169Z"
+  }
+]

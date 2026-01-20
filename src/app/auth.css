@@ -1,0 +1,262 @@
+/* Scoped styles for Auth pages */
+
+/* Poppins is handled via next/font/google in the layout/page */
+
+.auth-main {
+    background: #f8f8f8;
+    padding: 150px 0;
+    min-height: 100vh;
+}
+
+.auth-container {
+    width: 900px;
+    background: #fff;
+    margin: 0 auto;
+    box-shadow: 0px 15px 16.83px 0.17px rgba(0, 0, 0, 0.05);
+    border-radius: 20px;
+}
+
+.auth-content {
+    display: flex;
+    padding: 75px 0;
+}
+
+.signup-form,
+.signup-image,
+.signin-form,
+.signin-image {
+    width: 50%;
+    overflow: hidden;
+}
+
+.signup-form {
+    margin-left: 75px;
+    margin-right: 75px;
+    padding-left: 34px;
+}
+
+.signin-form {
+    margin-right: 90px;
+    margin-left: 80px;
+}
+
+.signup-image {
+    margin: 0 55px;
+    margin-top: 45px;
+}
+
+.signin-image {
+    margin-left: 110px;
+    margin-right: 20px;
+    margin-top: 10px;
+}
+
+.form-title {
+    margin-bottom: 33px;
+    font-weight: bold;
+    color: #222;
+    font-size: 36px;
+    line-height: 1.66;
+    font-family: var(--font-poppins);
+}
+
+.auth-form-group {
+    position: relative;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.auth-form-group:last-child {
+    margin-bottom: 0px;
+}
+
+.auth-input {
+    width: 100%;
+    display: block;
+    border: none;
+    border-bottom: 1px solid #999;
+    padding: 6px 30px;
+    font-family: var(--font-poppins);
+    box-sizing: border-box;
+    outline: none;
+    background: transparent;
+}
+
+.auth-input::placeholder {
+    color: #999;
+}
+
+.auth-input:focus {
+    border-bottom: 1px solid #222;
+}
+
+.auth-input:focus::placeholder {
+    color: #222;
+}
+
+/* Checkbox specific styles */
+.agree-term {
+    display: inline-block;
+    width: auto;
+}
+
+.label-agree-term {
+    position: relative;
+    top: 0%;
+    transform: translateY(0);
+    color: #222;
+    display: flex;
+    align-items: center;
+}
+
+.form-submit {
+    display: inline-block;
+    background: #6dabe4;
+    color: #fff;
+    border-bottom: none;
+    width: auto;
+    padding: 15px 39px;
+    border-radius: 5px;
+    margin-top: 25px;
+    cursor: pointer;
+    border: none;
+    font-family: var(--font-poppins);
+}
+
+.form-submit:hover {
+    background: #4292dc;
+}
+
+.signup-image-link {
+    font-size: 14px;
+    color: #222;
+    display: block;
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 20px;
+}
+
+.term-service {
+    font-size: 13px;
+    color: #222;
+    text-decoration: none;
+}
+
+/* Icons */
+.auth-label {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #222;
+}
+
+.social-login {
+    display: flex;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.social-label {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.socials {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.socials li {
+    padding: 5px;
+}
+
+.socials li a i {
+    width: 30px;
+    height: 30px;
+    color: #fff;
+    font-size: 14px;
+    border-radius: 5px;
+    padding: 8px;
+    /* rough adjustment for flex center */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: all 0.3s ease-out;
+}
+
+.socials li:hover a i {
+    transform: scale(1.3);
+}
+
+.zmdi-facebook {
+    background: #3b5998;
+}
+
+.zmdi-twitter {
+    background: #1da0f2;
+}
+
+.zmdi-google {
+    background: #e72734;
+}
+
+/* Responsive */
+@media screen and (max-width: 1200px) {
+    .auth-container {
+        width: calc(100% - 30px);
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .auth-main {
+        padding: 50px 0;
+    }
+
+    .auth-content {
+        flex-direction: column;
+        justify-content: center;
+        padding: 30px 0;
+    }
+
+    .signup-form {
+        margin-left: 0;
+        margin-right: 0;
+        padding: 0 30px;
+    }
+
+    .signin-image {
+        margin-left: 0;
+        margin-right: 0;
+        margin-top: 50px;
+        order: 2;
+    }
+
+    .signin-form {
+        order: 1;
+        margin-right: 0;
+        margin-left: 0;
+        padding: 0 30px;
+    }
+
+    .signup-form,
+    .signup-image,
+    .signin-form,
+    .signin-image {
+        width: auto;
+        overflow: visible;
+        /* Allow content to overflow if needed */
+    }
+
+    .social-login {
+        justify-content: center;
+    }
+
+    .form-title {
+        text-align: center;
+    }
+}
